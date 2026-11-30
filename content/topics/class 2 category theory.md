@@ -19,7 +19,7 @@ Meaning: diagrams have no loops; any two paths of length at least 2 between the 
 
 > [!definition] Product
 > 
-> Let $\mathcal{C}$ be a category and $A, B \in \operatorname{Ob}(\mathcal{C})$. A **[[Category Theory#Product|product]]** of $A$ and $B$ is given by:
+> Let $\mathcal{C}$ be a category and $A, B \in \operatorname{Ob}(\mathcal{C})$. A **[[product|product]]** of $A$ and $B$ is given by:
 > 
 > - an object $A \times B \in \operatorname{Ob}(\mathcal{C})$
 > - a pair of morphisms $\pi_1 : A \times B \to A$, $\pi_2 : A \times B \to B$, called **projections**
@@ -30,7 +30,7 @@ Meaning: diagrams have no loops; any two paths of length at least 2 between the 
 
 **Answer.** The definition is an "iff": *if* a product exists, it satisfies these conditions, and vice versa. It doesn't force $\mathcal{C}$ to have all products — the morphisms from the product to some other object could simply fail to exist.
 
-Products are commutative up to [[Category Theory#Isomorphism|isomorphism]], and the product $A \times B$ exists iff it exists "in both directions" (the universal property holds symmetrically in $A,B$).
+Products are commutative up to [[isomorphism|isomorphism]], and the product $A \times B$ exists iff it exists "in both directions" (the universal property holds symmetrically in $A,B$).
 
 _Examples._
 
@@ -52,7 +52,7 @@ $$\langle f, g\rangle \circ h = \langle f \circ h,\ g \circ h\rangle$$
 
 > [!definition] Terminal object
 > 
-> A category $\mathcal{C}$ has a **[[Category Theory#Terminal object|terminal object]]** (or _final object_) if there is $1 \in \operatorname{Ob}(\mathcal{C})$ such that for every object $X$, there is a unique morphism $!_X : X \to 1$ (also written $1_X$).
+> A category $\mathcal{C}$ has a **[[terminal-object|terminal object]]** (or _final object_) if there is $1 \in \operatorname{Ob}(\mathcal{C})$ such that for every object $X$, there is a unique morphism $!_X : X \to 1$ (also written $1_X$).
 
 _Examples._
 
@@ -64,7 +64,7 @@ _Examples._
 
 ## Finite products
 
-**Definition (cartesian category).** $\mathcal{C}$ **has finite products** (is _cartesian_) if it has a [[Category Theory#Terminal object|terminal object]] $1$ and, for every pair of objects $A,B$, their binary [[Category Theory#Product|product]] $A \times B$. (Compare [[Category Theory#Cartesian closed|cartesian closed]], a stronger notion from [[class 7]].)
+**Definition (cartesian category).** $\mathcal{C}$ **has finite products** (is _cartesian_) if it has a [[terminal-object|terminal object]] $1$ and, for every pair of objects $A,B$, their binary [[product|product]] $A \times B$. (Compare [[cartesian-closed|cartesian closed]], a stronger notion from [[class 7]].)
 
 *(See also: nLab, generalized products/limits — paste the full link here.)*
 

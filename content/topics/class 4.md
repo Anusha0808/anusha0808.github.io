@@ -68,7 +68,7 @@ $$F(f'\circ f,\ g'\circ g) = (f'\circ f)\times(g'\circ g) = (f'\times g')\circ(f
 
 > [!definition] Natural transformation
 >
-> Let $F,G : \mathcal{C}\to\mathcal{D}$ be functors. A **[[Category Theory#Natural transformation|natural transformation]]** $\alpha : F \Rightarrow G$ is a family of morphisms $\{\alpha_A : FA \to GA\}_{A\in\operatorname{Ob}(\mathcal{C})}$ such that for every $f : A \to B$ in $\mathcal{C}$:
+> Let $F,G : \mathcal{C}\to\mathcal{D}$ be functors. A **[[natural-transformation|natural transformation]]** $\alpha : F \Rightarrow G$ is a family of morphisms $\{\alpha_A : FA \to GA\}_{A\in\operatorname{Ob}(\mathcal{C})}$ such that for every $f : A \to B$ in $\mathcal{C}$:
 > $$Gf \circ \alpha_A = \alpha_B \circ Ff$$
 
 ## Natural Transformations
@@ -107,7 +107,7 @@ If C and D are categories, we define the functor category [C,D] to be the catego
 - identity is the identity natural transformation
 - composition 
 
-**Definition ([[Category Theory#Functor|functor]] category $[\mathcal{C},\mathcal{D}]$).**
+**Definition ([[functor|functor]] category $[\mathcal{C},\mathcal{D}]$).**
 - objects: functors $F : \mathcal{C}\to\mathcal{D}$
 - morphisms: natural transformations $\alpha : F \Rightarrow G$
 - identity: the identity natural transformation

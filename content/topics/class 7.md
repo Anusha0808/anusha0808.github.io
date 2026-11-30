@@ -34,9 +34,9 @@ A Monad on a category C is given by the following data:
 
 > [!definition] Monad
 >
-> A **[[Category Theory#Monad|monad]]** on a category $\mathcal{C}$ is:
+> A **[[monad|monad]]** on a category $\mathcal{C}$ is:
 > - an endofunctor $T:\mathcal{C}\to\mathcal{C}$
-> - a [[Category Theory#Natural transformation|natural transformation]] $\eta : \operatorname{Id}\Rightarrow T$, the **unit**
+> - a [[natural-transformation|natural transformation]] $\eta : \operatorname{Id}\Rightarrow T$, the **unit**
 > - a natural transformation $\mu : T\circ T \Rightarrow T$, the **multiplication**
 >
 > satisfying the monad laws, for every object of $\mathcal{C}$:
