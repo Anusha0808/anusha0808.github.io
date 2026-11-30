@@ -20,9 +20,3 @@ I also like to do Pilates!
 I think I might end up joining the Category Theory cult. 
 
 I support Palestine 🇵🇸 and Gen-z protests happening in India.
-
-## informatics olympiad
-
-^e10c6f
-
-Before my university, I was [[lost]] and then found by [Informatics Olympiad](https://en.wikipedia.org/wiki/International_Olympiad_in_Informatics?useskin=vector), which became my home and niche for roughly a year and a half. During this time, I also got a chance to be in India's team for [[European Girls Olympiad In Informatics (EGOI)]] in 2023, and grabbed a bronze.

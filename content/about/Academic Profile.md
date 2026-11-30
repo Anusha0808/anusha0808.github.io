@@ -9,7 +9,6 @@ date: 27 September, 2026
 
 ###### Studying bisimulation quotients of automatic trees to determine conditions for finiteness and decidability _(May 2026 – July 2026)_
 > Supervised by Prof. Dietmar Berwanger and Prof. Laurent Doyen
-
 ###### Constructing Adaptive Strategies for Discrete Bidding Games with Mean-payoff Objective _(May 2025 – August 2025)_
 > Supervised by Dr. Guy Avni and Suman Sadhukhan.  
 > Designed and implemented algorithms for computing Offline Best Responses and Iterative Sequences of Best Responses.
@@ -60,29 +59,12 @@ date: 27 September, 2026
 ## SPONSORSHIPS
 
 - **ANU [[Godel| Logic Summer School]]**, Canberra, Australia — _December 2025_
-    
     - Sponsored to travel and attend.
-        
 ## OLYMPIAD EXPERIENCE
 
 - **[[European Girls Olympiad In Informatics (EGOI)]]** — _2023_
-    
     - Represented India as part of a four-member team; awarded a Bronze Medal in Sweden.
-        
-- **Indian National Olympiad in Informatics** — _2023_
-    
+- **Indian National Olympiad in [[Informatics Olympiad]]atics** — _2023_
     - Final Round of the official Informatics Olympiad in India; awarded a Bronze Medal.
-        
-- **EGOI Team Selection Test, India** — _2023_
-    
-    - 1st position.
-        
-- **Asia-Pacific Informatics Olympiad, China** — _2023_
-    
-    - Invited to represent India.
-        
 - **IOI Training Camp** — _2023_
-    
     - Selected to attend as one of 30 high school students nationwide.
-        
-
