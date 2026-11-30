@@ -10,8 +10,8 @@ I missed this class, so the notes were borrowed from a friend and converted to m
 
 ### Definition
 
-Let $\mathcal{C}$ and $\mathcal{D}$ be two categories, $G: \mathcal{D} \to \mathcal{C}$ a [[glossary/functor|functor]], and $C \in \operatorname{Ob}(\mathcal{C})$.
-A **[[glossary/universal-arrow|universal arrow]]** from $C$ to $G$ is a pair $(r, \eta_C)$, where:
+Let $\mathcal{C}$ and $\mathcal{D}$ be two categories, $G: \mathcal{D} \to \mathcal{C}$ a functor, and $C \in \operatorname{Ob}(\mathcal{C})$.
+A **universal arrow** from $C$ to $G$ is a pair $(r, \eta_C)$, where:
 - $r \in \operatorname{Ob}(\mathcal{D})$
 - $\eta_C: C \to G(r)$ is a morphism in $\mathcal{C}$
 
@@ -29,7 +29,7 @@ Whenever we have a function from $C$ to some "good" object, and by good we mean 
 Let $G: \mathcal{D} \to \mathcal{C}$ be a functor. If for every object $C \in \operatorname{Ob}(\mathcal{C})$, there exists a universal arrow $(F(C), \eta_C)$ from $C$ to $G$, then:
 
 1. $F(-)$ uniquely extends to a functor $F: \mathcal{C} \to \mathcal{D}$.
-2. $\eta: \operatorname{Id}_{\mathcal{C}} \Rightarrow G \circ F$ is a [[glossary/natural-transformation|natural transformation]].
+2. $\eta: \operatorname{Id}_{\mathcal{C}} \Rightarrow G \circ F$ is a natural transformation.
 
 What it means is that, for all self loops in $C$, under the natural transformation, they might get mapped to some different object but it remains a self loop?
 ### Proof Outline
@@ -69,7 +69,7 @@ Consider the forgetful functor $G = U: \mathbf{Vect} \to \mathbf{Set}$.
 
 ### Definition
 
-Let $\mathcal{C}$ and $\mathcal{D}$ be two categories. An **[[glossary/adjunction|adjunction]]** from $\mathcal{C}$ to $\mathcal{D}$ is a triple $(F, G, \theta)$, where:
+Let $\mathcal{C}$ and $\mathcal{D}$ be two categories. An **adjunction** from $\mathcal{C}$ to $\mathcal{D}$ is a triple $(F, G, \theta)$, where:
 
 - $F: \mathcal{C} \to \mathcal{D}$ and $G: \mathcal{D} \to \mathcal{C}$ are functors.
 - $\theta$ is a collection of bijection maps indexed by $C \in \operatorname{Ob}(\mathcal{C})$ and $D \in \operatorname{Ob}(\mathcal{D})$
