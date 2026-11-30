@@ -47,8 +47,8 @@ $U(V) = V$ the underlying set
 
 
 > [!NOTE] proposition
-> Let C be a category with binary products $(- \times -)$
-Show that the assignment $(- \times -)$ is a functor
+> Let C be a category with binary [[glossary/product|products]] $(- \times -)$
+Show that the assignment $(- \times -)$ is a [[glossary/functor|functor]]
 $(- \times -): C \times C \rightarrow C$ 
 
 Proof.
@@ -66,7 +66,7 @@ $F(id_A, id_B) = id_A \times id_B = < pi_A, pi_B> = id_{A \times B}$
 
 ## Natural Transformations
 Let $F,G : C \to D$ be two functors.
-A natural transformation $\alpha: F \implies G$ is a family of morphisms $\{\alpha_A : FA \to GA\}_{A \in Ob(C)}$ indexed by the objects of C such that for every obejcts A, B of C and every morphism f: A to B we have that Gf circ alpha_A = alpha_B circ Ff
+A [[glossary/natural-transformation|natural transformation]] $\alpha: F \implies G$ is a family of morphisms $\{\alpha_A : FA \to GA\}_{A \in Ob(C)}$ indexed by the objects of C such that for every obejcts A, B of C and every morphism f: A to B we have that Gf circ alpha_A = alpha_B circ Ff
 ![[Pasted image 20260928152945.png|480]]
 
 ### Examples
@@ -114,7 +114,7 @@ Natural Transformations also compose.
 Prove this.
 
 ## Category of functors
-If C and D are categories, we define the functor category [C,D] to be the category with the 
+If C and D are categories, we define the [[glossary/functor|functor]] category [C,D] to be the category with the 
 - objects are functors $F : C \to D$
 - morphisms are natural Transformations $\alpha : F \implies G$
 - identity is the identity natural transformation

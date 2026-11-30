@@ -12,7 +12,7 @@ excludeFromIndex: "true"
 ## cartesian closed
 
 > [!NOTE] Definition
-> A Category C is cartesian closed if it has finite products and the functor $( - \times B) : C \to C$ is a left adjoint for every $B \in OB(C)$
+> A Category C is **[[glossary/cartesian-closed|cartesian closed]]** if it has finite [[glossary/product|products]] and the [[glossary/functor|functor]] $( - \times B) : C \to C$ is a left adjoint for every $B \in OB(C)$
 
 Remark: this gives us a family of adjoints indexed by objects in C
 
@@ -36,7 +36,7 @@ some notes here
 
 ## Questions from last year(s) exams
 ### Monad
-A Monad on a category C is given by the following data:
+A **[[glossary/monad|Monad]]** on a category C is given by the following data:
 - an endofunctor $T: C \to C$
 - a natural transformation $\eta : id \implies T$ called unit 
 - a natural transformation $\mu : T \cdot T \implies T$ multiplication
