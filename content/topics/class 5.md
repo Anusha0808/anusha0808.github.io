@@ -20,7 +20,7 @@ A **universal arrow** from $C$ to $G$ is a pair $(r, \eta_C)$, where:
 
 **Proposition.** Let $G:\mathcal{D}\to\mathcal{C}$ be a functor. If every $C\in\operatorname{Ob}(\mathcal{C})$ has a universal arrow $(F(C),\eta_C)$ to $G$, then:
 1. $F(-)$ extends uniquely to a functor $F:\mathcal{C}\to\mathcal{D}$.
-2. $\eta : \operatorname{Id}_{\mathcal{C}} \Rightarrow G\circ F$ is a [[glossary/natural-transformation|natural transformation]].
+2. $\eta : \operatorname{Id}_{\mathcal{C}} \Rightarrow G\circ F$ is a [[Category Theory#Natural transformation|natural transformation]].
 
 *Open question.* Does this mean that self-loops in $\mathcal{C}$ stay self-loops after applying $\eta$ — i.e. $\eta$ might send an object to a different one, but does a morphism from an object to itself still come back as a loop?
 
@@ -51,7 +51,7 @@ Let $\mathcal{C}$ and $\mathcal{D}$ be two categories. An **adjunction** f
 
 > [!definition] Adjunction
 >
-> An **[[glossary/adjunction]]** from $\mathcal{C}$ to $\mathcal{D}$ is a triple $(F,G,\theta)$ with $F:\mathcal{C}\to\mathcal{D}$, $G:\mathcal{D}\to\mathcal{C}$ functors and a family of bijections
+> An **[[Category Theory#Adjunction|adjunction]]** from $\mathcal{C}$ to $\mathcal{D}$ is a triple $(F,G,\theta)$ with $F:\mathcal{C}\to\mathcal{D}$, $G:\mathcal{D}\to\mathcal{C}$ functors and a family of bijections
 > $$\theta_{C,D} : \mathcal{C}(C,GD) \xrightarrow{\cong} \mathcal{D}(FC,D)$$
 > natural in both $C$ and $D$: for $g:C'\to C$, $h:D\to D'$,
 > $$\theta_{C',D'}(G(h)\circ f\circ g) = h\circ\theta_{C,D}(f)\circ F(g)$$

@@ -12,10 +12,10 @@ date: 7 September 2026
 
 > [!definition] Category
 > 
-> A **category** $\mathcal{C}$ consists of the following data:
+> A **[[Category Theory#Category|category]]** $\mathcal{C}$ consists of the following data:
 > 
 > - a collection of objects $\mathcal{C}_o$
-> - for any pair of objects $A$ and $B$, a collection of morphisms $\mathcal{C}_m(A,B)$
+> - for any pair of objects $A$ and $B$, a collection of [[Category Theory#Morphism|morphisms]] $\mathcal{C}_m(A,B)$
 > - for any morphism $f \in \mathcal{C}_m(A,B)$ and any morphism $g \in \mathcal{C}_m(B,C)$, a morphism $(g \odot f) \in \mathcal{C}_m(A,C)$, called the _composition_ of $g$ and $f$
 > - for any object $A$, an identity morphism $\operatorname{id}_A \in \mathcal{C}_m(A,A)$
 >
@@ -82,7 +82,7 @@ $$g \circ f = h \circ f \implies g = h$$
 - $f$ surjective $\implies$ $f$ epi.
 - Suppose $f$ is *not* surjective. Then $g,h$ can agree on the image of $f$ (so $g \circ f = h \circ f$) while disagreeing somewhere outside it — so $g \ne h$ overall.
 
-**Definition (Isomorphism).** $f : A \to B$ is an **isomorphism** if there exists $g : B \to A$ with $g \circ f = \operatorname{id}_A$ and $f \circ g = \operatorname{id}_B$.
+**Definition ([[Category Theory#Isomorphism|Isomorphism]]).** $f : A \to B$ is an **isomorphism** if there exists $g : B \to A$ with $g \circ f = \operatorname{id}_A$ and $f \circ g = \operatorname{id}_B$.
 
 *Remark:* the inverse, when it exists, is unique.
 
@@ -92,7 +92,7 @@ $$g \circ f = h \circ f \implies g = h$$
 
 ## Functor
 
-A **functor** is a morphism _between categories_.
+A **[[Category Theory#Functor|functor]]** is a morphism _between categories_.
 
 > [!definition] Functor
 >
