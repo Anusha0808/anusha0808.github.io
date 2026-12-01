@@ -624,7 +624,17 @@ article {
   }
 
   .explorer-content {
-    position: relative;
+    // Stock Quartz already makes .explorer-content `position: absolute`
+    // on mobile (it's a full-viewport slide-in panel there, sized with
+    // height: 100dvh). That's already a positioning context for the twig
+    // decoration below, so only force `relative` on desktop/tablet, where
+    // stock leaves position unset. Overriding it unconditionally used to
+    // knock .explorer-content out of absolute positioning on mobile while
+    // its height: 100dvh stayed in effect, so in dark mode the panel sat
+    // in normal flow and filled the whole left sidebar.
+    @media all and not ($mobile) {
+      position: relative;
+    }
 
     &::before {
       content: "";
