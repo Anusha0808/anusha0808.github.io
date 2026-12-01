@@ -454,7 +454,18 @@ article {
 // simply unreachable — there is nothing to scroll. Let each sidebar scroll
 // internally instead of silently clipping its own content. Harmless on
 // tablet/mobile, where height is unset and nothing overflows to begin with.
+//
+// min-height: 0 is the part that actually matters: .sidebar is a CSS grid
+// item (grid-area: grid-sidebar-*), and grid items default to
+// min-height: auto, which lets their content's intrinsic height override
+// an explicit height whenever the content is taller. Without it, the
+// sidebar box itself silently grows past 100vh to fit everything, so
+// overflow-y: auto above never has anything to actually overflow against —
+// the box just sticks out past the viewport instead of scrolling. Pinning
+// min-height to 0 forces the browser to respect height: 100vh and let the
+// overflow rule do its job.
 .sidebar {
+  min-height: 0;
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: var(--gray) transparent;
