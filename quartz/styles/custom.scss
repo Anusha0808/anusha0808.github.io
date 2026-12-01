@@ -447,6 +447,27 @@ article {
 // 6. SIDEBARS (dark theme) + POPOVERS
 // =============================================================================
 
+// Stock Quartz gives .sidebar a fixed height: 100vh with position: sticky
+// (desktop) and no overflow handling. Once meta info + tags + a long table
+// of contents + the graph add up to more than one screen's height, anything
+// past that point (often the Backlinks box, since it renders last) is
+// simply unreachable — there is nothing to scroll. Let each sidebar scroll
+// internally instead of silently clipping its own content. Harmless on
+// tablet/mobile, where height is unset and nothing overflows to begin with.
+.sidebar {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gray) transparent;
+}
+
+// On tablet/mobile the right sidebar switches to a row of fixed-height
+// (24rem) columns; each one needs its own scroll too, for the same reason.
+@media all and not ($desktop) {
+  .right.sidebar > * {
+    overflow-y: auto;
+  }
+}
+
 :root[saved-theme="dark"] {
   // text selection
   ::selection {
