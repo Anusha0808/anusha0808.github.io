@@ -447,6 +447,38 @@ article {
 // 6. SIDEBARS (dark theme) + POPOVERS
 // =============================================================================
 
+// Stock Quartz gives .sidebar a fixed height: 100vh with position: sticky
+// (desktop) and no overflow handling. Once meta info + tags + a long table
+// of contents + the graph add up to more than one screen's height, anything
+// past that point (often the Backlinks box, since it renders last) is
+// simply unreachable — there is nothing to scroll. Let each sidebar scroll
+// internally instead of silently clipping its own content. Harmless on
+// tablet/mobile, where height is unset and nothing overflows to begin with.
+//
+// min-height: 0 is the part that actually matters: .sidebar is a CSS grid
+// item (grid-area: grid-sidebar-*), and grid items default to
+// min-height: auto, which lets their content's intrinsic height override
+// an explicit height whenever the content is taller. Without it, the
+// sidebar box itself silently grows past 100vh to fit everything, so
+// overflow-y: auto above never has anything to actually overflow against —
+// the box just sticks out past the viewport instead of scrolling. Pinning
+// min-height to 0 forces the browser to respect height: 100vh and let the
+// overflow rule do its job.
+.sidebar {
+  min-height: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gray) transparent;
+}
+
+// On tablet/mobile the right sidebar switches to a row of fixed-height
+// (24rem) columns; each one needs its own scroll too, for the same reason.
+@media all and not ($desktop) {
+  .right.sidebar > * {
+    overflow-y: auto;
+  }
+}
+
 :root[saved-theme="dark"] {
   // text selection
   ::selection {
@@ -592,7 +624,17 @@ article {
   }
 
   .explorer-content {
-    position: relative;
+    // Stock Quartz already makes .explorer-content `position: absolute`
+    // on mobile (it's a full-viewport slide-in panel there, sized with
+    // height: 100dvh). That's already a positioning context for the twig
+    // decoration below, so only force `relative` on desktop/tablet, where
+    // stock leaves position unset. Overriding it unconditionally used to
+    // knock .explorer-content out of absolute positioning on mobile while
+    // its height: 100dvh stayed in effect, so in dark mode the panel sat
+    // in normal flow and filled the whole left sidebar.
+    @media all and not ($mobile) {
+      position: relative;
+    }
 
     &::before {
       content: "";
