@@ -9,7 +9,7 @@ date: 3 October, 2026
 >Little darlin'  
   It's been a long, cold, lonely winter   
  Little darlin'  
-  It feels like years since it's been here
+  It feels like years since it's been cleared
 > ...
 >Here comes the sun,
   Here comes the sun 
