@@ -712,19 +712,23 @@ article {
   display: none !important;
 }
 
-// two-column grid
+// three-column grid (was two) — smaller cards fit more per row
 .page-listing ul.section-ul {
   display: grid !important;
-  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  column-gap: 3.5rem !important;
-  row-gap: 2.5rem !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  column-gap: 2rem !important;
+  row-gap: 1.5rem !important;
   margin: 2rem 0 !important;
   padding: 0 !important;
   border: none !important;
 
+  @media all and (not ($desktop)) {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
   @media all and ($mobile) {
     grid-template-columns: 1fr !important;
-    row-gap: 2rem !important;
+    row-gap: 1.2rem !important;
   }
 }
 
@@ -735,9 +739,9 @@ article {
   isolation: isolate;
   box-sizing: border-box;
   min-width: 0;
-  min-height: 340px;
+  min-height: 170px;
   margin: 0 !important;
-  padding: 7.2rem 3.8rem !important;
+  padding: 3rem 1.8rem !important;
   border: none !important;
   background: transparent !important;
   list-style: none !important;
@@ -763,8 +767,8 @@ article {
   }
 
   @media all and ($mobile) {
-    min-height: 230px;
-    padding: 3.5rem 2.8rem !important;
+    min-height: 150px;
+    padding: 2.2rem 1.6rem !important;
   }
 
   // entry content
@@ -781,22 +785,22 @@ article {
 // date
 .page-listing .section > p.meta {
   order: 1;
-  margin: 0 0 1rem !important;
-  font-size: 0.78rem;
+  margin: 0 0 0.5rem !important;
+  font-size: 0.75rem;
   color: var(--gray);
 }
 
 // title
 .page-listing .section > .desc {
   order: 2;
-  margin: 0 0 1.5rem;
+  margin: 0 0 0.6rem;
 
   h3 {
     margin: 0 !important;
     font-family: var(--headerFont);
-    font-size: 1.4rem;
+    font-size: 1.2rem;
     font-weight: 500;
-    line-height: 1.4;
+    line-height: 1.3;
 
     a {
       color: var(--dark);
