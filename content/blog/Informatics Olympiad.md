@@ -19,7 +19,7 @@ I think its very beautiful to see how a person thinks, and how a little nudge an
 
 I am gonna try to keep updating my blog related to informatics and my teaching experience in it. For now, here are some of my preparation tips and some interesting problems.
 
-I am also trying to organise a bootcamp with one of my olympiad friends, Srivaths. Here is the very new website for it, which I must accept that I vibecoded in a hurry. It's [*The Silver Cow*](https://thesilvercow.com), ~~because of Bessie~~. 
+[[it seems like I like teaching]]
 ## other posts in this section
 [[what to think after reading the problem statement?]]
 [[greedy|Introduction to Greedy through the problem Cow Tipping]]
